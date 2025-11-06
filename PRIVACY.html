@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Article Quizzer — Privacy Policy</title>
+  <style>
+    :root{
+      --bg:#ffffff;--fg:#0f172a;--muted:#475569;--accent:#0ea5e9;--border:#e2e8f0
+    }
+    body{font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:var(--bg);color:var(--fg);}
+    .wrap{max-width: 720px; margin: 40px auto; padding: 0 16px;}
+    h1{font-size: 28px; margin: 0 0 12px; background: linear-gradient(90deg,#22d3ee,#0ea5e9); -webkit-background-clip: text; background-clip:text; -webkit-text-fill-color: transparent;}
+    h2{margin-top: 24px;}
+    p,li{line-height:1.65}
+    .card{border:1px solid var(--border); border-radius:12px; padding:16px; background:#fff}
+    a{color:#0ea5e9}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Privacy Policy</h1>
+    <div class="card">
+      <p><strong>Article Quizzer</strong> does not collect, store, or transmit any personal data.</p>
+      <h2>How it works</h2>
+      <ul>
+        <li>By default, all processing happens locally in your browser. The extension reads the current page’s visible text to generate questions and highlights.</li>
+        <li>Optional AI features (Quiz/Q&amp;A) call a user‑configured endpoint (e.g., your own server or OpenAI API). If enabled, the page title and extracted article text are sent <em>only</em> to that endpoint to generate quiz questions or answers. The extension does not send data anywhere else.</li>
+        <li>No analytics, tracking, or third‑party scripts are included.</li>
+      </ul>
+      <h2>Data access</h2>
+      <ul>
+        <li>The extension only accesses the active tab when you click the extension (using the <code>activeTab</code> permission). It does not run automatically on all sites.</li>
+      </ul>
+      <h2>Contact</h2>
+      <p>For privacy concerns, please reach out via the store listing contact or your project repository.</p>
+    </div>
+  </main>
+</body>
+</html>
